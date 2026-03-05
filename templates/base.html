@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TranscribeFlow</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="header">
+    <h2>TranscribeFlow</h2>
+    <div class="profile-menu">
+        {{ session['user'] }}
+        <a href="{{ url_for('logout') }}">Logout</a>
+    </div>
+</div>
+
+<div class="app-container">
+    <div class="sidebar">
+        <a href="/home">Dashboard</a>
+        <a href="/transcripts">My Transcripts</a>
+        <a href="/uploads">My Uploads</a>
+        <a href="/profile">My Profile</a>
+        <a href="/settings">Settings</a>
+    </div>
+
+    <div class="main-content">
+        {% block content %}{% endblock %}
+    </div>
+</div>
+
+</body>
+</html>

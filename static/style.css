@@ -1,0 +1,322 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: #e6f4ff;
+    font-family: Arial, sans-serif;
+}
+
+.container {
+    width: 80%;
+    max-width: 900px;
+    margin: 80px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0px 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+h2 {
+    color: #0077b6;
+    margin-bottom: 20px;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+.btn-group {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+input[type="file"] {
+    width: 100%;
+    font-size: 16px;
+    padding: 10px;
+}
+
+button {
+    padding: 14px 35px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    background-color: #0077b6;
+    color: white;
+    cursor: pointer;
+}
+
+button.signup {
+    background-color: #00b4d8;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.message {
+    margin-top: 15px;
+    color: red;
+}
+
+.signup-btn {
+    margin-top: 10px;
+    background-color: #00b4d8;
+}
+
+.transcription-box {
+    margin-top: 10px;
+    padding: 25px;
+    background-color: #f0f9ff;
+    border-radius: 10px;
+    text-align: left;
+    min-height: 150px;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: linear-gradient(to right, #007bff, #00c6ff);
+    color: white;
+}
+
+.header-right {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.welcome-text {
+    font-weight: 500;
+    font-size: 15px;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.avatar {
+    width: 35px;
+    height: 35px;
+    background: #5e5aad;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.app-container {
+    display: flex;
+    height: 100vh;
+}
+
+.sidebar {
+    width: 220px;
+    background-color: #023e8a;
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar a {
+    color: white;
+    padding: 15px;
+    text-decoration: none;
+}
+
+.sidebar a:hover {
+    background-color: #0077b6;
+}
+
+.main-content {
+    flex: 1;
+    padding: 40px;
+    background-color: #f4f9ff;
+    overflow-y: auto;
+}
+.transcription-box h3 {
+    margin-bottom: 10px;
+    color: #0077b6;
+}
+
+.output-heading {
+    margin-top: 30px;
+    text-align: left;
+    color: #0077b6;
+}
+
+.loader {
+    display: none;
+    margin: 20px auto;
+    border: 6px solid #f3f3f3;
+    border-top: 6px solid #0077b6;
+    border-radius: 50%;
+    width: 50px;
+    height: 50px;
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    100% { transform: rotate(360deg); }
+}
+
+.header {
+    background-color: #0077b6;
+    color: white;
+    padding: 15px 30px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    box-sizing: border-box;  
+}
+
+.header h1 {
+    margin: 0;
+}
+
+.logout-btn {
+    background: white;
+    color: #007bff;
+    padding: 6px 14px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+
+.dark-mode {
+    background-color: #121212;
+    color: white;
+}
+
+.dark-mode .main-content {
+    background-color: #1e1e1e;
+}
+
+.record-section {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#startBtn {
+    background-color: green;
+    color: white;
+    padding: 10px 20px;
+}
+
+#stopBtn {
+    background-color: red;
+    color: white;
+    padding: 10px 20px;
+}
+
+.main-wrapper {
+    max-width: 900px;
+    margin: 40px auto;
+}
+
+.card {
+    flex: 1;
+    padding: 25px;
+    background: #f4f6f8;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+
+.card h2 {
+    margin-bottom: 20px;
+    color: #0077b6;
+}
+
+.record-controls button {
+    margin: 0 10px;
+    padding: 10px 25px;
+}
+
+.output-heading {
+    margin-top: 30px;
+    margin-bottom: 10px;
+    color: #0077b6;
+}
+
+.output-section {
+    margin-top: 40px;
+}
+
+.output-box {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    min-height: 120px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+    white-space: pre-wrap;
+}
+
+.main-container {
+    width: 85%;
+    margin: auto;
+    margin-top: 30px;
+}
+
+.loader {
+    display: none;
+    margin: 20px auto;
+    border: 6px solid #eee;
+    border-top: 6px solid #0077b6;
+    border-radius: 50%;
+    width: 45px;
+    height: 45px;
+    animation: spin 1s linear infinite;
+}
+
+.download-buttons{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    margin-top:20px;
+    }
+    
+.download-btn{
+    background:#2f80ed;
+    color:white;
+    border:none;
+    padding:12px 22px;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    }
+    
+.download-btn:hover{
+    background:#1c60b8;
+    }
+
+.top-section {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+@keyframes spin {
+    100% { transform: rotate(360deg); }
+}
